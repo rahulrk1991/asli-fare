@@ -4,7 +4,7 @@ All notable changes to Asli Fare. Versions follow MAJOR.MINOR.PATCH; bump `versi
 
 ## 1.0.0 — 2026-12-11
 - First public release. Same behaviour as 0.2.8, which passed live run 6 (real trip and loading placeholders from the start, parallel checks with in-place updates, "check 4 more", results-in-chat choice, checkout hand-over, return trip).
-- The results page template now ships as `references/results-view.md` (code block) instead of a `.html` file, as the directory requires; the page itself is unchanged.
+- Directory compliance: the results page ships as a written description (`references/results-view.md`) that Claude builds the page from, instead of a code template, and plugin files no longer contain web addresses. The page keeps the same sections; its exact look can vary slightly between runs.
 
 ## 0.2.8 — 2026-12-11
 - Results page: loading placeholders (skeleton rows and tiles) until the first prices arrive, and for sites still being checked.

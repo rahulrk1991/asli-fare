@@ -20,7 +20,7 @@ Always say "checkout page" to the user (sites call it the payment page). When ta
 - **Never type** card numbers, CVV, expiry, OTPs, UPI PINs or passwords. If a site wants a card number to "check eligibility", skip that check or ask the user to type it in themselves.
 - **Never accept card numbers.** Cards are only ever bank plus card name (e.g. "HDFC Infinia", "Amex Platinum Reserve"). If the user types or pastes anything that looks like a card number (12 to 19 digits, with or without spaces or dashes), a CVV, an expiry date or an OTP: don't repeat it, use it or put it anywhere. Say you don't need it, suggest they delete the message if they can, and ask for the card name only. Never ask for ID numbers or photos of cards.
 - **Never use Claude's memory or past chats**, for cards, passengers, contact details, trips or anything else. Use only what the user gives in this conversation. Don't search for earlier chats, and don't save a profile anywhere: no memory, no file.
-- **No add-ons** unless asked: insurance, cancellation or date-change protection, seats, meals, extra baggage, cabs, donations, memberships. Full list in `references/traps.md`.
+- **No add-ons** unless asked: insurance, cancellation or date-change protection, seats, meals, extra baggage, cabs, donations, memberships. Full list in [traps](references/traps.md).
 - **Honest labels** on every price and every offer (see "Labels" below). Never call a fee "zero" or a total "final" unless it was seen at checkout with that payment tab selected.
 - **Never get past bot checks or CAPTCHAs.** Open the site's home page first and retry once, or skip the site and say so.
 - **No price watching.** This skill checks prices now. Don't offer to track fares or send alerts.
@@ -66,9 +66,9 @@ Send one short message, as plain text, with popular cards as a placeholder, and 
 - If they skip it or say "just find it", price UPI and codes that work with any card, and say that card offers might do better.
 
 ### After that, ask only if the price depends on it
-Match what they typed against `references/cards-india.md` ("emeralde" → ICICI Emeralde Private Metal), and look up the current offers before asking anything else. Ask a follow-up, in one line, only when the answer would change the price: e.g. the card variant, the network (Visa, Mastercard, RuPay), which bank issued their OneCard, credit or debit. Keep a card that isn't listed as typed.
+Match what they typed against [Indian cards catalogue](references/cards-india.md) ("emeralde" → ICICI Emeralde Private Metal), and look up the current offers before asking anything else. Ask a follow-up, in one line, only when the answer would change the price: e.g. the card variant, the network (Visa, Mastercard, RuPay), which bank issued their OneCard, credit or debit. Keep a card that isn't listed as typed.
 
-Do the same for passengers: if infants, children, seniors, students or armed-forces travellers come up, see `references/travellers.md`, and for an infant ask once whether to keep to comfortable hours (about 9 am to 10:30 pm). If the origin or destination has more than one airport (`references/airports.md`), include them by default and say which you're checking.
+Do the same for passengers: if infants, children, seniors, students or armed-forces travellers come up, see [travellers](references/travellers.md), and for an infant ask once whether to keep to comfortable hours (about 9 am to 10:30 pm). If the origin or destination has more than one airport ([airports](references/airports.md)), include them by default and say which you're checking.
 
 ## Passenger details for price checks
 Sites need passenger names to reach the checkout page. By default use clearly fake but valid-looking **placeholder names** (e.g. "Test Traveller") for price checks, and say so. Keep the right passenger **types and ages**, because prices differ for infants, children and seniors.
@@ -80,7 +80,7 @@ Sites need passenger names to reach the checkout page. By default use clearly fa
 The user has already given the trip and the cards. Decide the order of sites and codes yourself and keep going. Never ask which site or coupon to check next, or whether to check in parallel. If they say "find it" or similar, that is permission for everything short of payment and typing their details. The only questions allowed are: the cards (once), a detail that changes the price, the next batch, the hand-over, and something that truly blocks all progress.
 
 ## Workflow: search in batches
-Sites are checked in **batches of about four**, most useful first (the batches are in `references/sites.md`). Every batch ends with its best one or two options checked as far as the site allows (checkout page, or review page). After each batch, report and ask whether to check the next one.
+Sites are checked in **batches of about four**, most useful first (the batches are in [sites](references/sites.md)). Every batch ends with its best one or two options checked as far as the site allows (checkout page, or review page). After each batch, report and ask whether to check the next one.
 
 ### Step 1: Quick offer scan (once, before batch 1)
 Search the web for current domestic flight offers covering:
@@ -89,7 +89,7 @@ Search the web for current domestic flight offers covering:
 - codes that work with any card (e.g. "no convenience fee" codes);
 - **app-only offers.** The website can't apply these. List them separately, e.g. "There's a ₹600 offer in the MakeMyTrip app only."
 
-Read the terms using the checklist in `references/offers-and-cards.md`.
+Read the terms using the checklist in [offers and cards](references/offers-and-cards.md).
 
 ### Step 2: Find fares in the batch
 - **Batch 1 always starts with Google Flights** for each airport pair and date, on the **Cheapest** tab (not "Best"). Open the top results' booking options to see each seller, including the airline's own site.
@@ -124,12 +124,12 @@ Stop when the user says so or the list runs out. If they're away and don't answe
 
 ### The results view
 The user chooses where results go in the first message: **live page** (default) or **chat**.
-- **Live page:** create it before opening the first site, from the template in `references/results-view.md` (the code block inside it): an artifact if this chat can make one (including a tool that has to be loaded first).
-  - **Fill it before the first publish, in one write.** Copy the template, replace the `const DATA={...};` line with this trip's `trip`, `when` and every site of the batch in `sites` as "queued", and publish that. Never publish the template unchanged, and never rely on a separate script, file or later step to fill it in.
-  - **Check it before opening any site:** the published page must contain the trip (e.g. "Delhi → Mumbai") and must not contain "Site A", "Origin" or "Destination". If it fails, republish the same artifact with the right `DATA`; if that fails too, say so and switch to results in chat. Do not start searching while the page shows sample data.
-  - While no prices are in, the page shows loading placeholders by itself; don't add fake rows to make it look busy.
-- **Update the same artifact at every change of step**, not only when a site finishes: set each site's `step` (searching, coupons, checking, done, skipped with a `note`), add results to `DATA.options`, and set `DATA.updated` to the current time. Change only the `DATA` object. Never create a second one, and never mark a step that hasn't happened.
-- When the batch ends, fill `DATA.next` with the next batch's sites so the page shows the "Check more" button.
+- **Live page:** create it before opening the first site, following [the results view description](references/results-view.md): an artifact if this chat can make one (including a tool that has to be loaded first).
+  - **Fill it before the first publish, in one write:** the first version already shows this trip, its date and passengers, and every site of the batch as queued. Never publish an empty or sample page, and never rely on a separate script, file or later step to fill it in.
+  - **Check it before opening any site:** the published page must contain the trip (e.g. "Delhi → Mumbai") and must not contain "Site A", "Origin" or "Destination". If it fails, republish the same artifact; if that fails too, say so and switch to results in chat. Do not start searching while the page shows sample data.
+  - While no prices are in, the page shows loading placeholders; don't add fake rows to make it look busy.
+- **Update the same artifact at every change of step**, not only when a site finishes: each site's step (searching, trying offers, reading final total, done, or skipped with the reason), each new result, and the "updated" time. Change only what changed. Never create a second one, and never mark a step that hasn't happened.
+- When the batch ends, add the next batch's sites so the page shows the "Check more" button.
 - It holds the trip, sites, prices and card names only: no passenger names, contacts or booking numbers. Never publish or share it.
 - **Chat:** show the same view once, at the end of the batch, with an inline visual or widget tool (its "Check more" button sends the message itself). No such tool: use the table.
 - **Live page asked for but no artifact tool:** do as for chat. **Neither:** say "This chat can't show the live view, so here is a table." and use the table.
@@ -228,10 +228,10 @@ This needs a browser tool that works on live sites. Pick without asking, in this
 Say which one in one line before opening sites, e.g. "Checking in your Chrome, you'll see the tabs open" or "Checking in the browser pane inside the Claude app, not your Chrome." If the user asks for the other one, switch. Load that browser's skill first, if one exists. Without a browser, give a search-only result with every price labelled "estimated", and say the checkout checks weren't possible.
 
 ## Reference files
-- `references/sites.md`: which sites to check, in batches
-- `references/results-view.md`: the interactive comparison page, as a code block; fill in `DATA` only
-- `references/airports.md`: Indian cities with more than one airport
-- `references/offers-and-cards.md`: how to read card and UPI offers
-- `references/cards-india.md`: Indian credit cards by bank, for matching typed card names
-- `references/travellers.md`: infants, children, seniors, students, armed forces and other special fares
-- `references/traps.md`: known site traps and add-ons (dated examples; re-check them live)
+- [sites](references/sites.md): which sites to check, in batches
+- [results view](references/results-view.md): what the live results page shows
+- [airports](references/airports.md): Indian cities with more than one airport
+- [offers and cards](references/offers-and-cards.md): how to read card and UPI offers
+- [Indian cards catalogue](references/cards-india.md): Indian credit cards by bank, for matching typed card names
+- [travellers](references/travellers.md): infants, children, seniors, students, armed forces and other special fares
+- [traps](references/traps.md): known site traps and add-ons (dated examples; re-check them live)
