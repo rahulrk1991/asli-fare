@@ -1,0 +1,24 @@
+{
+  "name": "asli-fare",
+  "version": "1.0.0",
+  "displayName": "Asli Fare",
+  "description": "An independent flight-buying agent for domestic flights in India: finds the cheapest way to book, with card and UPI offers and every checkout fee counted, then stops at the checkout page for you to pay. Never pays, never types card details.",
+  "author": {
+    "name": "Rahul Khanvilkar",
+    "url": "https://github.com/rahulrk1991"
+  },
+  "homepage": "https://github.com/rahulrk1991/asli-fare",
+  "repository": "https://github.com/rahulrk1991/asli-fare",
+  "license": "MIT",
+  "keywords": [
+    "travel",
+    "flights",
+    "india",
+    "cheap flights",
+    "airfare",
+    "credit card offers",
+    "upi",
+    "booking"
+  ],
+  "icon": "./logo.svg"
+}
