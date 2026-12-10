@@ -124,7 +124,7 @@ Stop when the user says so or the list runs out. If they're away and don't answe
 
 ### The results view
 The user chooses where results go in the first message: **live page** (default) or **chat**.
-- **Live page:** create it before opening the first site, from `references/results-view.html`: an artifact if this chat can make one (including a tool that has to be loaded first).
+- **Live page:** create it before opening the first site, from the template in `references/results-view.md` (the code block inside it): an artifact if this chat can make one (including a tool that has to be loaded first).
   - **Fill it before the first publish, in one write.** Copy the template, replace the `const DATA={...};` line with this trip's `trip`, `when` and every site of the batch in `sites` as "queued", and publish that. Never publish the template unchanged, and never rely on a separate script, file or later step to fill it in.
   - **Check it before opening any site:** the published page must contain the trip (e.g. "Delhi → Mumbai") and must not contain "Site A", "Origin" or "Destination". If it fails, republish the same artifact with the right `DATA`; if that fails too, say so and switch to results in chat. Do not start searching while the page shows sample data.
   - While no prices are in, the page shows loading placeholders by itself; don't add fake rows to make it look busy.
@@ -229,7 +229,7 @@ Say which one in one line before opening sites, e.g. "Checking in your Chrome, y
 
 ## Reference files
 - `references/sites.md`: which sites to check, in batches
-- `references/results-view.html`: the interactive comparison; fill in `DATA` only
+- `references/results-view.md`: the interactive comparison page, as a code block; fill in `DATA` only
 - `references/airports.md`: Indian cities with more than one airport
 - `references/offers-and-cards.md`: how to read card and UPI offers
 - `references/cards-india.md`: Indian credit cards by bank, for matching typed card names
