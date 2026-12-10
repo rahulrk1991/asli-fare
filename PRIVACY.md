@@ -23,4 +23,4 @@ Your Claude app may keep the conversation, and its own memory, according to your
 If you choose the live results page, Claude makes a private page in your Claude account showing the trip, sites, prices and card names. It never includes passenger names, contact details or booking numbers, and stays private unless you share it.
 
 ## Contact
-Questions or concerns: open an issue at https://github.com/rahulrk1991/asli-fare/issues
+Questions or concerns: open an issue on the plugin's GitHub repository, linked from its directory listing.
