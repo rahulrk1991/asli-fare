@@ -1,6 +1,6 @@
 # Indian credit cards: catalogue for matching card names
 
-**Last checked: 11 Dec 2026** (DBS and OneCard added the same day). Source: cardadvisor.in/cards, cross-checked with bank documents where a table says so. Names only: offer terms are always read live.
+**Last checked: 11 Dec 2026** (DBS and OneCard added the same day). Source: the CardAdvisor card catalogue, cross-checked with bank documents where a table says so. Names only: offer terms are always read live.
 
 ## How to use
 - Use it to match typed card names ("emeralde" → ICICI Emeralde Private Metal). Confirm a match in one line; if two cards fit, ask which.
@@ -153,7 +153,7 @@ One brand, issued by a partner bank: BOBCARD, CSB Bank, Federal Bank, SBM Bank I
 ## Utkarsh Small Finance Bank
 | Family | Cards |
 |---|---|
-| Co-brand | super.money superCard |
+| Co-brand | Super Money superCard |
 
 ## YES Bank
 | Family | Cards |
