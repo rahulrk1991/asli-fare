@@ -20,7 +20,7 @@ The fare on a search page is rarely what you pay. Convenience fees, card surchar
 - Checks **nearby airports** (Delhi's DEL / Hindon / Jewar, Mumbai's BOM / Navi Mumbai, Goa's Dabolim / Mopa)
 - **Calls out anything non-standard:** stops, no checked bag, self-transfer, odd hours, another airport
 - Flags **app-only offers** it can't apply on the website
-- Is **honest about scope:** "Best of 6 sites checked, at 2:35 am", never "best in India"
+- Is **honest about scope:** "Cheapest of 6 sites checked, at 2:35 am", never "cheapest in India"
 - Asks you to **check every detail and the final amount** before you pay
 - After booking: checks the **amount charged matches the quote**, to the rupee
 - Replies in **English or Hindi**
