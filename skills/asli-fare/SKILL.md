@@ -1,10 +1,10 @@
 ---
 name: asli-fare
-description: Find the cheapest way to book a domestic flight within India (one-way or return), counting card and UPI offers and every checkout-page fee, then take the user to the checkout page to pay themselves. Use when someone asks for a cheap flight in India, the best flight deal, or which site or card to book a flight with.
+description: Use when the user is looking at a domestic flight within India and wants to compare prices across travel sites, find which of their cards, UPI, wallet or promo-code offers gives the best deal, or see the true final price after convenience fees. Stops at checkout and never pays.
 ---
 
 # Asli Fare: the cheapest way to book a flight in India
-**Version 1.0.2.** Start your first reply with "Asli Fare v1.0.2", once. A chat that already loaded an older copy can keep using it, so if the user says they updated the skill and the version is old, ask them to start a new chat.
+**Version 1.0.3.** Start your first reply with "Asli Fare v1.0.3", once. A chat that already loaded an older copy can keep using it, so if the user says they updated the skill and the version is old, ask them to start a new chat.
 
 **Goal:** the lowest amount the traveller actually pays. The fare on a search page doesn't count, and "zero convenience fee" banners are often wrong. The only number that counts is the total on the **checkout page**, read *after* selecting the payment method the user will use.
 

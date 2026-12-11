@@ -1,8 +1,8 @@
 # Asli Fare ✈️
 
-**An independent flight-buying agent for India: it finds the cheapest way to book a domestic flight.**
+**An independent flight-buying agent for India: it searches many booking sites for a domestic flight, applies the card and UPI offers you name, and shows what you'd really pay at checkout.**
 
-The cheapest fare on a search page is rarely what you pay. Convenience fees, card surcharges, infant fees and add-ons only show up at checkout, and card offers have fine print. Asli Fare checks the **final amount at the checkout page** across booking sites and airlines, with offers for the cards you name and UPI codes applied, and tells you exactly where to book and how to pay. It isn't a search engine and isn't paid by any airline, booking site or bank.
+The fare on a search page is rarely what you pay. Convenience fees, card surcharges, infant fees and add-ons only show up at checkout, and card offers have fine print. Asli Fare checks the **final amount at the checkout page** across booking sites and airlines, with offers for the cards you name and UPI codes applied, and tells you exactly where to book and how to pay. It isn't a search engine and isn't paid by any airline, booking site or bank.
 
 ## What it does
 - **Domestic flights within India, one-way and return.** International and multi-city trips are coming later.
@@ -57,9 +57,9 @@ The cheapest fare on a search page is rarely what you pay. Convenience fees, car
 **Claude app:** add the `skills/asli-fare` folder as a skill, where your plan and organisation allow it.
 
 ## Try it
-- "Find me the cheapest flight from Delhi to Goa on 20 Jan, 2 adults and a baby"
-- "Bengaluru to Mumbai return, 14–17 Feb, check offers on HDFC Regalia and Amex Platinum"
-- "Cheapest way to fly Pune to Kolkata on 3 March, nonstop only"
+- "Delhi to Goa on 20 Jan. I have an HDFC Regalia and an ICICI Amazon Pay card."
+- "Bengaluru to Pune next Friday evening. Which site and card give the best final price?"
+- "Mumbai to Kolkata this weekend, paying by UPI."
 
 ## Good to know
 - Prices and offers change by the minute. Every price is labelled **checked at checkout**, **checked on review page** or **estimated**, with the time it was checked.
