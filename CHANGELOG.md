@@ -2,8 +2,11 @@
 
 All notable changes to Asli Fare. Versions follow MAJOR.MINOR.PATCH; bump `version` in `.claude-plugin/plugin.json` to match.
 
+## 1.0.2 — 2026-12-11
+- Listing icon moved to the place the directory reads it from, so the logo shows on the listing. No change to how the plugin works.
+
 ## 1.0.1 — 2026-12-11
-- Listing icon is now a PNG (`logo.png`), since the directory didn't show the SVG logo. No change to how the plugin works.
+- First try at the listing icon (a PNG version of the logo). Not released: the directory refused it.
 
 ## 1.0.0 — 2026-12-11
 - First public release. Same behaviour as 0.2.8, which passed live run 6 (real trip and loading placeholders from the start, parallel checks with in-place updates, "check 4 more", results-in-chat choice, checkout hand-over, return trip).
@@ -70,7 +73,7 @@ All notable changes to Asli Fare. Versions follow MAJOR.MINOR.PATCH; bump `versi
 ## 0.1.1 — 2026-12-11
 - Renamed from Sasti Udaan to Asli Fare (plugin name `asli-fare`).
 - Profile is never saved in Claude's memory; Claude asks the user for a Drive or local file to keep `asli-fare-profile.md` in.
-- Added logo (`logo.svg`) and `icon` / `displayName` in plugin.json.
+- Added a logo, and `icon` / `displayName` in plugin.json.
 
 ## 0.1.0 — 2026-12-11
 - First version: India flight finder skill (domestic + international, one-way, round trip, multi-city).
