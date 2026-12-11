@@ -1,6 +1,8 @@
 # Asli Fare ✈️
 
-**Find what an Indian domestic flight really costs.** Asli Fare checks up to 12 booking and airline sites, tries the card and UPI offers you name, adds the checkout fees, and stops before payment so you pay yourself.
+**No more checkout surprises!**
+
+Find what an Indian domestic flight really costs. Asli Fare checks up to 12 booking and airline sites, tries the card and UPI offers you name, adds the checkout fees, and stops before payment so you pay yourself.
 
 The fare on a search page is rarely what you pay. Convenience fees, card surcharges, infant fees and add-ons only show up at checkout, and card offers have fine print. Asli Fare is independent: it isn't paid by any airline, booking site or bank.
 
