@@ -2,6 +2,9 @@
 
 All notable changes to Asli Fare. Versions follow MAJOR.MINOR.PATCH; bump `version` in `.claude-plugin/plugin.json` to match.
 
+## 1.0.4 — 2026-12-11
+- Same as 1.0.3, with the examples in the README and skill written as plain text instead of code blocks. No change to how the plugin works.
+
 ## 1.0.3 — 2026-12-11
 - New listing description and search keywords, a clearer skill description, and README wording that matches. No change to how the plugin works.
 - Icon setup back to how 1.0.0 had it; the listing icon is set in the directory portal.
