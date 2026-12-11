@@ -2,6 +2,11 @@
 
 All notable changes to Asli Fare. Versions follow MAJOR.MINOR.PATCH; bump `version` in `.claude-plugin/plugin.json` to match.
 
+## 1.0.6 — 2026-12-11
+- New listing description: leads with India and the real price, says "up to 12 sites" and "the offers you name". Same text in the plugin and marketplace files.
+- Shorter skill description that fits on the skills page; skill and plugin versions match again.
+- README: examples first, a five-point summary, an illustrative savings example, one privacy and safety section, and clearer notes on sign-ins, bot checks and the after-booking check. No change to how the plugin works.
+
 ## 1.0.5 — 2026-12-11
 - Listing description now matches everywhere (the directory page was still showing the old one). No change to how the plugin works; the skill itself is unchanged and still says v1.0.4.
 

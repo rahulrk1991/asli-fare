@@ -3,12 +3,12 @@
   "owner": {
     "name": "Rahul Khanvilkar"
   },
-  "description": "Asli Fare: compare flight prices across Indian booking sites, with card and UPI offers and checkout fees counted.",
+  "description": "Asli Fare: find what an Indian domestic flight really costs, with card and UPI offers and checkout fees counted.",
   "plugins": [
     {
       "name": "asli-fare",
       "source": "./",
-      "description": "Search 10+ flight sites, use card offers, find the best deal across them all. Hours of work, done in minutes. Asli Fare applies every offer you qualify for, adds the convenience fees each site only shows at the last step, and stops at checkout so you pay yourself.",
+      "description": "Find what an Indian domestic flight really costs. Asli Fare checks up to 12 booking and airline sites, tries the card and UPI offers you name, adds the checkout fees, and stops before payment so you pay yourself.",
       "category": "travel",
       "tags": [
         "travel",

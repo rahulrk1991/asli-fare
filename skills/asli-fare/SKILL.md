@@ -1,10 +1,10 @@
 ---
 name: asli-fare
-description: Use when the user is looking at a domestic flight within India and wants to compare prices across travel sites, find which of their cards, UPI, wallet or promo-code offers gives the best deal, or see the true final price after convenience fees. Stops at checkout and never pays.
+description: Compare Indian domestic flight prices across booking sites, with the card, UPI and promo offers you name and checkout fees. Never pays. Also covers wallet offers.
 ---
 
-# Asli Fare: the cheapest way to book a flight in India
-**Version 1.0.4.** Start your first reply with "Asli Fare v1.0.4", once. A chat that already loaded an older copy can keep using it, so if the user says they updated the skill and the version is old, ask them to start a new chat.
+# Asli Fare: what an Indian domestic flight really costs
+**Version 1.0.6.** Start your first reply with "Asli Fare v1.0.6", once. A chat that already loaded an older copy can keep using it, so if the user says they updated the skill and the version is old, ask them to start a new chat.
 
 **Goal:** the lowest amount the traveller actually pays. The fare on a search page doesn't count, and "zero convenience fee" banners are often wrong. The only number that counts is the total on the **checkout page**, read *after* selecting the payment method the user will use.
 
