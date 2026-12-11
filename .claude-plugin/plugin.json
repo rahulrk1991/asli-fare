@@ -1,6 +1,6 @@
 {
   "name": "asli-fare",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "displayName": "Asli Fare",
   "description": "An independent flight-buying agent for domestic flights in India: finds the cheapest way to book, with card and UPI offers and every checkout fee counted, then stops at the checkout page for you to pay. Never pays, never types card details.",
   "author": {
@@ -21,5 +21,5 @@
     "upi",
     "booking"
   ],
-  "icon": "./logo.png"
+  "icon": "./.claude-plugin/icon.png"
 }
