@@ -3,12 +3,12 @@
   "owner": {
     "name": "Rahul Khanvilkar"
   },
-  "description": "Asli Fare: the cheapest way to book a flight in India.",
+  "description": "Asli Fare: compare flight prices across Indian booking sites, with card and UPI offers and checkout fees counted.",
   "plugins": [
     {
       "name": "asli-fare",
       "source": "./",
-      "description": "An independent flight-buying agent for domestic flights in India: finds the cheapest way to book, with card and UPI offers and every checkout fee counted, then stops at the checkout page for you to pay. Never pays, never types card details.",
+      "description": "Search 10+ flight sites, use card offers, find the best deal across them all. Hours of work, done in minutes. Asli Fare applies every offer you qualify for, adds the convenience fees each site only shows at the last step, and stops at checkout so you pay yourself.",
       "category": "travel",
       "tags": [
         "travel",

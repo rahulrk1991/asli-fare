@@ -2,6 +2,9 @@
 
 All notable changes to Asli Fare. Versions follow MAJOR.MINOR.PATCH; bump `version` in `.claude-plugin/plugin.json` to match.
 
+## 1.0.5 — 2026-12-11
+- Listing description now matches everywhere (the directory page was still showing the old one). No change to how the plugin works; the skill itself is unchanged and still says v1.0.4.
+
 ## 1.0.4 — 2026-12-11
 - Same as 1.0.3, with the examples in the README and skill written as plain text instead of code blocks. No change to how the plugin works.
 
