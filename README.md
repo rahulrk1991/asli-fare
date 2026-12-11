@@ -49,12 +49,9 @@ The fare on a search page is rarely what you pay. Convenience fees, card surchar
 - Web search.
 
 ## Install
-**Claude Code:**
-```
-/plugin marketplace add rahulrk1991/asli-fare
-/plugin install asli-fare@asli-fare
-```
-**Claude app:** add the `skills/asli-fare` folder as a skill, where your plan and organisation allow it.
+**Claude Code:** add this GitHub repo (rahulrk1991/asli-fare) as a plugin marketplace, then install the asli-fare plugin from it.
+
+**Claude app:** add the skills/asli-fare folder as a skill, where your plan and organisation allow it.
 
 ## Try it
 - "Delhi to Goa on 20 Jan. I have an HDFC Regalia and an ICICI Amazon Pay card."

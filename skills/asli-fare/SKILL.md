@@ -4,7 +4,7 @@ description: Use when the user is looking at a domestic flight within India and 
 ---
 
 # Asli Fare: the cheapest way to book a flight in India
-**Version 1.0.3.** Start your first reply with "Asli Fare v1.0.3", once. A chat that already loaded an older copy can keep using it, so if the user says they updated the skill and the version is old, ask them to start a new chat.
+**Version 1.0.4.** Start your first reply with "Asli Fare v1.0.4", once. A chat that already loaded an older copy can keep using it, so if the user says they updated the skill and the version is old, ask them to start a new chat.
 
 **Goal:** the lowest amount the traveller actually pays. The fare on a search page doesn't count, and "zero convenience fee" banners are often wrong. The only number that counts is the total on the **checkout page**, read *after* selecting the payment method the user will use.
 
@@ -54,7 +54,7 @@ If a date fails, say what's wrong in one line and ask for the right one.
 Send one short message, as plain text, with popular cards as a placeholder, and state the defaults in the same message:
 
 > Which cards do you want me to check offers for, and do you pay by UPI? Type it in one line, bank and card name only, never numbers. For example:
-> `HDFC Regalia Gold, ICICI Amazon Pay, SBI Cashback, Axis ACE, UPI yes`
+> HDFC Regalia Gold, ICICI Amazon Pay, SBI Cashback, Axis ACE, UPI yes
 >
 > I'll assume 1 adult, 15 kg checked bag, no add-ons, non-stop and one-stop flights. Say if anything is different.
 >
@@ -143,7 +143,7 @@ Say it if a site is skipped or blocked, and why. Don't wait for a reply; carry o
 
 ### Work in parallel (the default)
 Skip this only if the user said "one at a time". Do these in order at the start of every batch:
-1. **Open all the tabs first.** Before reading any page, create one tab per site and load every search link you can build, in a single batched call if the browser tool has one (in Claude in Chrome, `browser_batch`). Do not read, click or screenshot anything until every tab is loading.
+1. **Open all the tabs first.** Before reading any page, create one tab per site and load every search link you can build, in a single batched call if the browser tool has one (in Claude in Chrome, browser_batch). Do not read, click or screenshot anything until every tab is loading.
 2. **Hand each site to a helper** if a helper-agent tool is available (it may have to be loaded first): start them all in one message, one site and one tab each. Each returns flight, fare type, checked bag, code, discount, fees, final total, offer label, how it was checked and the time.
 3. **No helpers:** rotate. Act on one tab, and while it loads move to the next. Never wait on a single page.
 4. Say in one line which of the two you are doing: "Checking 4 sites with 4 helpers" or "4 tabs open, working through them in turn (no helpers in this chat)".
@@ -165,18 +165,17 @@ Put these at the **top** of the reply when the cheapest option has any of the fo
 2. **One-line verdict:** "Book IndiGo 6E 2134 on EaseMyTrip, pay by UPI: ₹14,820 for 2 adults + 1 infant."
 3. **Is this a good price?** Only if Google Flights showed a price-level note: e.g. "Google Flights rates this route's prices as low right now, about ₹900 below usual." Otherwise leave this line out.
 4. **Savings breakdown**, for the same flight and fare conditions only:
-   ```
-   Lowest search-page price        ₹16,720
-   Better booking site              −₹600
-   UPI code (applied at checkout)   −₹900
-   Fees at checkout                 −₹400  (lower than the search site's)
-   You pay                         ₹14,820   (checked at checkout, 2:35 am)
-   Not counted: HDFC offer, could save another ₹1,000 (not confirmed)
-   ```
+   - Lowest search-page price: ₹16,720
+   - Better booking site: −₹600
+   - UPI code (applied at checkout): −₹900
+   - Fees at checkout: −₹400 (lower than the search site's)
+   - You pay: ₹14,820 (checked at checkout, 2:35 am)
+   - Not counted: HDFC offer, could save another ₹1,000 (not confirmed)
+
    Each line is the change from the line above. If the flight or fare type differs from the search-page one, don't call it a saving; say what changed.
 5. **Call-outs** (see above).
 6. **Comparison**, sorted by final total, with these fields for each option:
-   `Site | Flight, times, airports | Stops | Checked bag | Payment + code | Fare | Discount | Fees | Final | Offer label | How checked, time`
+   Site, flight with times and airports, stops, checked bag, payment and code, fare, discount, fees, final total, offer label, and how and when it was checked.
    - The live results page already holds this: update it with the final figures and point to it. Use only checked or labelled numbers; leave a payment method out of an option if you didn't see its total.
    - Keep the plain table in the reply as well.
 7. **Fallbacks by payment method:** the best site, code and total for each card the user named, and for UPI. If one route fails (a used-up offer, an unfunded debit card), the next is already priced.
@@ -185,9 +184,9 @@ Put these at the **top** of the reply when the cheapest option has any of the fo
 10. **Next batch** offer (see Step 4), if sites are left.
 11. **A line to keep.** End with a copy-paste line so they needn't type the cards next time, and say this, in these words:
     > Asli Fare saves nothing. Keep this line wherever you like and paste it next time. Your Claude app may still keep this chat or its own memory, depending on your settings.
-    ```
-    Check offers for: HDFC Regalia Gold, Amex Platinum Reserve. UPI: yes.
-    ```
+
+    > Check offers for: HDFC Regalia Gold, Amex Platinum Reserve. UPI: yes.
+
     Only card names, UPI and non-default preferences go in it: no numbers, names, dates of birth or contacts. Don't save it yourself.
 
 Reply in the user's language: English or Hindi, as they write.
