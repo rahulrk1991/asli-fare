@@ -2,6 +2,9 @@
 
 All notable changes to Asli Fare. Versions follow MAJOR.MINOR.PATCH; bump `version` in `.claude-plugin/plugin.json` to match.
 
+## 1.0.1 — 2026-12-11
+- Listing icon is now a PNG (`logo.png`), since the directory didn't show the SVG logo. No change to how the plugin works.
+
 ## 1.0.0 — 2026-12-11
 - First public release. Same behaviour as 0.2.8, which passed live run 6 (real trip and loading placeholders from the start, parallel checks with in-place updates, "check 4 more", results-in-chat choice, checkout hand-over, return trip).
 - Directory compliance: the results page ships as a written description (`references/results-view.md`) that Claude builds the page from, instead of a code template, and plugin files no longer contain web addresses. The page keeps the same sections; its exact look can vary slightly between runs.
